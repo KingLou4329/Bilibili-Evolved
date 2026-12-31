@@ -235,7 +235,6 @@ body.disable-feeds-filter-card {
     padding-bottom: 14px;
     position: sticky;
     top: 0;
-    background-color: inherit;
     display: flex;
     align-items: center;
     justify-content: space-between;
